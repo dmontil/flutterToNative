@@ -21,22 +21,23 @@ export default function IOSHome() {
         <div className="container mx-auto px-4 text-center">
           <div className="inline-flex items-center rounded-full border border-primary/20 bg-primary/5 px-3 py-1 text-sm font-medium text-primary mb-6">
             <span className="flex h-2 w-2 rounded-full bg-green-500 mr-2 animate-pulse"></span>
-            Early Access: $19.99 — Engineers are landing iOS roles in weeks
+            Early Access: $19.99 — The Flutter → iOS playbook
           </div>
 
           <h1 className="text-5xl md:text-7xl font-bold tracking-tighter mb-6 bg-gradient-to-r from-foreground to-foreground/60 bg-clip-text text-transparent">
-            Your Next Title: <br className="hidden md:block" />
-            <span className="text-indigo-500">Senior iOS Engineer</span>
+            From Flutter developer to iOS engineer <br className="hidden md:block" />
+            <span className="text-indigo-500">without starting from zero</span>
           </h1>
 
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-6 leading-relaxed">
-            You already have the engineering brain. You just need the <strong>Swift vocabulary</strong>, the <strong>architecture patterns</strong>, and the <strong>interview confidence</strong> to walk into any iOS role as a senior — not start over as a junior.
+            A practical playbook to pass iOS interviews using your existing Flutter experience.
+            Stop feeling stuck in Flutter. Learn what actually matters in iOS.
           </p>
 
           <div className="max-w-xl mx-auto mb-8 grid gap-2 text-sm text-muted-foreground">
-            <div>✔ Land senior iOS roles with your Flutter experience as leverage</div>
-            <div>✔ Pass senior iOS interviews on the first try</div>
-            <div>✔ Ship production SwiftUI in days, not months</div>
+            <div>✔ No fluff. No theory. Just what actually matters.</div>
+            <div>✔ Learn only what iOS interviewers care about</div>
+            <div>✔ Position yourself as native-ready, fast</div>
           </div>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -51,7 +52,7 @@ export default function IOSHome() {
             ) : (
               <Link href="/pricing#ios">
                 <Button size="lg" className="h-12 px-8 text-base group">
-                  Start My iOS Career Track — $19.99
+                  Get the playbook — $19.99
                   <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </Button>
               </Link>
@@ -68,27 +69,27 @@ export default function IOSHome() {
       <section className="py-24 bg-secondary/30">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold tracking-tight mb-4">This isn't a Swift tutorial. It's a career accelerator.</h2>
+            <h2 className="text-3xl font-bold tracking-tight mb-4">If you're a Flutter developer, you've probably felt this:</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              You already think like a senior. We give you the iOS-specific knowledge to prove it — in interviews, in architecture reviews, and in production code.
+              You don't need to start over. You need a different approach.
             </p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
             <FeatureCard
               icon={<TrendingUp className="h-6 w-6 text-indigo-500" />}
-              title="Open Senior-Level Doors"
-              description="Native iOS roles at top companies are in high demand. Your Flutter years count — you just need the bridge to prove it."
+              title="Fewer job opportunities than native devs"
+              description="Great Flutter engineers get filtered out because companies still hire for native-first roles."
             />
             <FeatureCard
               icon={<Briefcase className="h-6 w-6 text-indigo-500" />}
-              title="Walk In as a Senior"
-              description="MVVM, Coordinators, SPM modularization, and the architecture decisions that separate seniors from juniors."
+              title="Getting rejected in iOS interviews"
+              description="You know how to build apps, but the Swift/SwiftUI language barrier kills your signal."
             />
             <FeatureCard
               icon={<Code2 className="h-6 w-6 text-indigo-500" />}
-              title="Crush the Interview"
-              description="ARC, concurrency, lifecycle — the exact questions FAANG interviewers ask, with answers that sound like 5 years of native experience."
+              title="Not knowing what to learn next"
+              description="You don't need everything. You need the right translation from Flutter to iOS."
             />
           </div>
         </div>
@@ -101,7 +102,7 @@ export default function IOSHome() {
           <p className="text-muted-foreground text-center mb-12 max-w-xl mx-auto">Real engineers who used this playbook to land senior iOS roles.</p>
           <div className="grid md:grid-cols-3 gap-8">
             <TestimonialCard
-              quote="Landed a senior iOS role in 6 weeks. The architecture section alone made me sound like I'd been doing native for years."
+              quote="Landed a senior iOS role after a focused ramp-up. The architecture section alone made me sound like I'd been doing native for years."
               author="Alex M."
               role="Senior Flutter → iOS Engineer @ Fintech"
             />

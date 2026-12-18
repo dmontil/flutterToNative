@@ -7,7 +7,7 @@ Ve a tu dashboard de Vercel > Settings > Environment Variables y añade estas va
 ### **Supabase Configuration**
 ```
 NEXT_PUBLIC_SUPABASE_URL=https://nmucsxqjmrxtaggxujqk.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_FneLa_ZAi2U4ibu9iRxwwA_wXlekHF5
+NEXT_PUBLIC_SUPABASE_ANON_KEY=tu_anon_o_publishable_key_aqui
 SUPABASE_SERVICE_ROLE_KEY=tu_service_role_key_aqui
 ```
 
